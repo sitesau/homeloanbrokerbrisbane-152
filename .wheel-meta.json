@@ -1,0 +1,19 @@
+{
+  "wheel_id": 143,
+  "structure": "umbrella",
+  "slug": "homeloanbrokerbrisbane-152",
+  "project": "home-loans-brisbane-9efdf49274249be63176278a5621c86e48c8befc",
+  "parent_t1_ref": "homeloanbrokerbrisbane-001",
+  "node_role": "buffer",
+  "money_target": "homeloanbrokerbrisbane.com.au",
+  "primary_kw": "home loans brisbane",
+  "intended_url": "https://vercel-cloudsites-hub.vercel.app/sites-01/home-loans-brisbane-9efdf49274249be63176278a5621c86e48c8befc/",
+  "writeback_nonce": "897fec8c5f2d0e05",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/homeloanbrokerbrisbane-001/",
+      "anchor": "home loans brisbane",
+      "rel": "follow"
+    }
+  ]
+}
